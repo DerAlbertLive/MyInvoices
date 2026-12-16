@@ -36,7 +36,7 @@ namespace Invoices.Core.Tests
 
     public record Gregor(string LieblingsFramework, string Version);
 
-    public class Albert
+    public record Albert
     {
 
         public Albert(string framework, string version)
