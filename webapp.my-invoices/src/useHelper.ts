@@ -1,4 +1,4 @@
-import { MountingOptions, shallowMount } from '@vue/test-utils';
+import { shallowMount } from '@vue/test-utils';
 import { defineComponent, h } from 'vue';
 
 export function mountCompositionWithWrapper<TComposition>(factory: () => TComposition) {
@@ -14,9 +14,7 @@ export function mountCompositionWithWrapper<TComposition>(factory: () => TCompos
     },
   });
 
-  const mountOptions: MountingOptions<never> = {};
-
-  const wrapper = shallowMount(component, mountOptions);
+  const wrapper = shallowMount(component, {});
 
   if (!composition) {
     throw Error('no composition could be created');
