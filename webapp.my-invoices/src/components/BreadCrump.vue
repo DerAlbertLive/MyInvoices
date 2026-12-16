@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { computed } from '@vue/reactivity';
+import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 
 type Crump = {
@@ -22,7 +22,7 @@ const breadCrumps = computed(() => {
   });
 
   const route = router.currentRoute.value;
-  let pathArray = router.currentRoute.value.path.split('/');
+  const pathArray = router.currentRoute.value.path.split('/');
   pathArray.shift();
 
   pathArray.forEach((value, index) => {
